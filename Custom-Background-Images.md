@@ -22,6 +22,10 @@ At this point it is also important to note that the image you choose will always
 5. Click on `File` > `Save As` to save your image as `.vtf` .
 
 # Replacing the stock background images with your own
+
+> [!IMPORTANT]
+> These instructions were written for skyhud specifically and may not be compatible with other HUDs.
+
 There are three background images in skyhud that you might want to replace with your own:
 * Loading screen/Startup screen
 
