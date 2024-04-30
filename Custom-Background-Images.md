@@ -15,7 +15,7 @@ At this point it is also important to note that the image you choose will always
 
 ![](https://i.ibb.co/K6csPqX/set-version-to-7.png)
 
-4. On the left bar you should be able to see a `Flags:` section. Tick `No Mipmap` and `No Level Of Detail` boxes. This will ensure that your image will always be shown at full quality, regardless of your graphics settings.
+4. On the left bar you should be able to see a `Flags:` section. Tick the `No Mipmap` and `No Level Of Detail` boxes. This will ensure that your image will always be shown at full quality, regardless of your graphics settings.
 
 ![](https://i.ibb.co/kXXht2X/flags.png)
 
