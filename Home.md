@@ -9,4 +9,6 @@ If you happen to need extra help or have any feedback or suggestions try one of 
 
 **PLEASE DO NOT ADD ME ON STEAM**
 
+> [!NOTE]
+> I am slowly working on this wiki on my free time as I'm pretty busy these days, so I apologize if you can't find what you need here yet. 
 
